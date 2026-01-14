@@ -1,0 +1,23 @@
+# Calibration target configuration - AprilGrid
+#
+# This is an AprilGrid calibration target configuration.
+# AprilGrid is recommended for IMU-camera calibration because
+# it provides unique corner IDs even with partial visibility.
+#
+# Generate your target PDF at: https://github.com/ethz-asl/kalibr/wiki/calibration-targets
+
+target_type: 'aprilgrid'
+
+# Number of tags in the grid
+tagCols: 6
+tagRows: 6
+
+# Size of each tag in meters
+tagSize: 0.088
+
+# Spacing between tags as a fraction of tagSize
+# e.g., 0.3 means 30% of tagSize gap between tags
+tagSpacing: 0.3
+
+# Optional: Tag family (default: t36h11)
+# tagFamily: 't36h11'

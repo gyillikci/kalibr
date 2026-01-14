@@ -1,0 +1,17 @@
+# Calibration target configuration - Checkerboard
+#
+# Standard checkerboard calibration target.
+# Note: Checkerboard is NOT recommended for IMU-camera calibration
+# because corners cannot be uniquely identified with partial visibility.
+# Use AprilGrid for IMU-camera calibration instead.
+
+target_type: 'checkerboard'
+
+# Number of internal corners (not squares!)
+# A 9x6 checkerboard has 10x7 squares
+targetCols: 9
+targetRows: 6
+
+# Size of each square in meters
+rowSpacingMeters: 0.03
+colSpacingMeters: 0.03
